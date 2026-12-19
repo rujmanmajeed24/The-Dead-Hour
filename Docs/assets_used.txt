@@ -1,0 +1,29 @@
+THE DEAD HOUR - ASSETS USED (EC-301 Computer Graphics)
+Team: Shamin (Blender/art), Rujman (Unity/programming)
+Format: Asset | Author | Source URL | Licence
+
+=== 3D MODELS ===
+Level shell (corridor, Lab 2, Cold Room, Security, Interrogation) | Shamin (original, bpy script build_dead_hour.py) | Own work | Original
+All props (autopsy table, body, shelving, crates, insulin vial, syringe, evidence bag, fridge, security desk, monitors, doors, evidence board, CCTV camera, biohazard bin, keycard, lanyard, hooded dummy, tox bench, lamps, intercom, gloves box) | Shamin (original, bpy script) | Own work | Original
+Suspect placeholders (coloured capsules at exact heights) | Rujman (Unity primitives) | Own work | Original
+
+=== CODE ===
+All C# scripts (PlayerController, InteractionRaycaster, EvidenceItem, EvidenceBag, GameManager, TerminalUI, HeightMeasure, DialogueRunner, ClueBoard, EndingController, LightingSetup, FlickerLight, AudioManager, etc.) | Rujman, written with AI assistance (Claude) | Own work | Original
+Blender build script build_dead_hour.py | Shamin, written with AI assistance (Claude) | Own work | Original
+Engine/tools | Unity 6.3 LTS (URP), Blender 5.2 LTS | unity.com, blender.org | Unity Personal licence / GPL
+
+=== AUDIO (all from Pixabay) ===
+Licence for all audio: Pixabay Content License (free for commercial and non-commercial use, no attribution required) - https://pixabay.com/service/license-summary/
+Industrial / lab hum | DRAGON-STUDIO | https://pixabay.com/sound-effects/search/lab%20hum/ | Pixabay Content License
+Tension loop | Kuzu420 | https://pixabay.com/sound-effects/search/tension%20loop/ | Pixabay Content License
+Door (creepy) | freesound_community | https://pixabay.com/sound-effects/search/door%20creepy/ | Pixabay Content License
+Footsteps | freesound_community | https://pixabay.com/sound-effects/search/footsteps/ | Pixabay Content License
+Glove snap | freesound_community | https://pixabay.com/sound-effects/search/glove%20snap/ | Pixabay Content License
+Camera shutter | freesound_community | https://pixabay.com/sound-effects/search/camera%20shutter/ | Pixabay Content License
+Intercom crackle | freesound_community | https://pixabay.com/sound-effects/search/intercom%20crackle/ | Pixabay Content License
+
+=== TEXTURES ===
+None external (flat PBR materials made in Blender/Unity URP Lit).
+
+=== VOICE ===
+Julian Marsh intercom voice line (marsh_intercom) | Generated with ElevenLabs Text to Speech (free plan), script written by the team | https://elevenlabs.io | ElevenLabs free tier (attribution: elevenlabs.io), used unedited
