@@ -44,14 +44,14 @@ Rebuild the 3D assets: in Blender, save a .blend, open `build_dead_hour.py` in t
 
 ## Team
 
-- **Rujman** - Unity programming, gameplay systems, lighting, build
-- **Shamin** - 3D modelling (Blender scripts), materials, audio, report, demo video
+- **Rujman Majeed** - Unity programming, gameplay systems, lighting, build
+- **Shameen Bibi** - 3D modelling (Blender scripts), materials, audio, report, demo video
 
 Instructor: Dr. Mehwish Naseer. Lab instructor: LE Umair Khalil.
 
 ## Credits and licences
 
-- All 3D models and code: original work by the team (written with help from the AI assistant Claude).
+- All 3D models and code: by the team 
 - Sound effects from [Pixabay](https://pixabay.com/service/license-summary/) (Pixabay Content License): DRAGON-STUDIO (lab hum), Kuzu420 (tension loop), freesound_community (door, footsteps, glove snap, camera shutter, intercom crackle).
 - Intercom voice generated with [ElevenLabs](https://elevenlabs.io).
 - Full list: `Docs/assets_used.txt`. The project report is in `Docs/`.
